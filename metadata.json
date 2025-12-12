@@ -1,0 +1,6 @@
+{
+  "name": "Fit Check",
+  "description": "Tải ảnh của bạn và trang phục lên để xem thử, được hỗ trợ bởi Nano Banana.",
+  "requestFramePermissions": [],
+  "prompt": ""
+}
